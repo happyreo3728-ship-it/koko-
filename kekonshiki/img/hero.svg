@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="ウェディングイメージ">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8dfd2"/>
+      <stop offset="1" stop-color="#9da98c"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#dfe3dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="800" cy="260" r="280" fill="#edf0e7" opacity=".34"/>
+  <path d="M0 670 C280 580 500 690 760 590 C1030 485 1310 610 1600 520 V900 H0Z" fill="#6d795f"/>
+  <path d="M0 760 C270 680 530 760 790 700 C1090 630 1310 710 1600 640 V900 H0Z" fill="#596451"/>
+  <g transform="translate(760 250)">
+    <circle cx="40" cy="80" r="50" fill="#e8d2c2"/>
+    <path d="M-24 126 C-40 240 35 275 105 380 L-120 530 C-55 380 -12 290 1 160Z" fill="url(#dress)"/>
+    <path d="M105 126 C88 220 125 288 150 380 L250 530 C175 360 160 270 145 160Z" fill="#f7f7ef"/>
+    <path d="M-35 126 C-70 230 -90 340 -150 440" fill="none" stroke="#e8d2c2" stroke-width="24" stroke-linecap="round"/>
+    <path d="M145 126 C190 220 250 300 300 380" fill="none" stroke="#e8d2c2" stroke-width="24" stroke-linecap="round"/>
+  </g>
+  <g fill="#f4eee2">
+    <circle cx="100" cy="180" r="52"/><circle cx="160" cy="250" r="38"/><circle cx="1430" cy="210" r="58"/><circle cx="1510" cy="300" r="42"/><circle cx="240" cy="400" r="24"/><circle cx="1370" cy="430" r="28"/>
+  </g>
+  <g fill="#bec7af"><circle cx="70" cy="260" r="20"/><circle cx="210" cy="180" r="28"/><circle cx="1490" cy="180" r="20"/><circle cx="1300" cy="300" r="26"/></g>
+</svg>

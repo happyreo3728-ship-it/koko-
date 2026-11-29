@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="結婚式のご案内">
+  <title>Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">
+      <a href="#top" aria-label="トップへ戻る">
+        <img src="img/logo.svg" alt="K&amp;G wedding logo">
+      </a>
+    </h1>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+      <span></span><span></span>
+      <span class="menu-label">Menu</span>
+    </button>
+    <nav class="global-nav" id="global-nav" aria-label="メインメニュー">
+      <a href="#concept">Concept</a>
+      <a href="#content">Content</a>
+      <a href="#access">Access</a>
+      <a href="#qa">Q &amp; A</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="ウェディングイメージ">
+      <img src="img/main.jpg" alt="花に囲まれるウェディングシーン">
+      <canvas class="hero-effects" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <p>Wedding Invitation</p>
+        <h2>koko <span>&amp;</span> gemi</h2>
+        <time datetime="2027-05-22">2027.may.28th</time>
+      </div>
+    </section>
+
+    <section class="section concept" id="concept">
+      <div class="section-heading">
+        <p>01</p>
+        <h2>CONCEPT</h2>
+      </div>
+      <div class="concept-inner">
+        <p class="lead">いつもの景色に、<br>特別な時間を。</p>
+        <div class="concept-copy">
+          <p>このたび、私たちは結婚式を挙げることになりました。</p>
+          <p>育んできた時間と、これからを共に歩む約束。<br>大切な皆さまとお会いできることを、心より楽しみにしております。</p>
+          <p class="signature">koko &amp; gemi</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content" id="content">
+      <div class="section-heading light">
+        <p>02</p>
+        <h2>CONTENT</h2>
+      </div>
+      <div class="schedule">
+        <article>
+          <span>14:00</span>
+          <h3>Reception</h3>
+          <p>受付開始</p>
+        </article>
+        <article>
+          <span>14:30</span>
+          <h3>Ceremony</h3>
+          <p>挙式</p>
+        </article>
+        <article>
+          <span>15:30</span>
+          <h3>Party</h3>
+          <p>披露宴</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section access" id="access">
+      <div class="section-heading">
+        <p>03</p>
+        <h2>ACCESS</h2>
+      </div>
+      <div class="access-grid">
+        <div class="access-info">
+          <p class="venue-type">THE WEDDING VENUE</p>
+          <h3>Inspire Hall</h3>
+          <address>
+            〒150-0002<br>
+            東京都渋谷区渋谷2丁目24番地
+          </address>
+          <a class="map-link" href="https://maps.google.com" target="_blank" rel="noopener">Google Mapsで見る</a>
+        </div>
+        <div class="access-map" aria-label="会場周辺地図">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.770164464064!2d139.6990555109779!3d35.65803387248062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b563b00109f%3A0x337328def1e2ab26!2z5riL6LC36aeF!5e0!3m2!1sja!2sjp!4v1795919658108!5m2!1sja!2sjp"
+            title="Google Maps - Inspire Hall"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+          <span class="map-pin">Inspire Hall</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section qa" id="qa">
+      <div class="section-heading">
+        <p>04</p>
+        <h2>Q &amp; A</h2>
+      </div>
+      <div class="qa-list">
+        <details>
+          <summary>ドレスコードはありますか？</summary>
+          <p>衣装の指定はございません。お好きな装いでお越しください。</p>
+        </details>
+        <details>
+          <summary>持ち物で必要なものはありますか？</summary>
+          <p>招待状をご持参ください。</p>
+        </details>
+        <details>
+          <summary>会場までのアクセスは？</summary>
+          <p>最寄り駅からお車で10分です。当日の案内図をご参照ください。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="footer-names">koko &amp; gemi</p>
+    <p>Thank you for celebrating with us</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/hero-effects.js"></script>
+</body>
+</html>
